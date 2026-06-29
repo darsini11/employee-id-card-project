@@ -1,0 +1,6 @@
+1. Created Catalog Item: Employee ID Card Request
+2. Added Variables (Name, Department, Reason)
+3. Created Approval Flow
+4. Configured Notification
+5. Created Admin Task
+6. Tested request successfully (REQ generated)
